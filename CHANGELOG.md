@@ -1,4 +1,7 @@
 # Changelog
+### [2.0.1](https://github.com/ratepay/php-library/compare/2.0.0...2.0.1) (2026-12-01)
+* Clean up old code
+
 ### [2.0.0](https://github.com/ratepay/php-library/compare/1.8.5...2.0.0) (2026-10-19)
 * Added SECCI Api Calls
 
