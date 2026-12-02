@@ -1,5 +1,5 @@
 # Changelog
-### [2.0.1](https://github.com/ratepay/php-library/compare/2.0.0...2.0.1) (2026-12-02)
+### [2.0.2](https://github.com/ratepay/php-library/compare/2.0.0...2.0.2) (2026-12-02)
 * Security: Enforce TLS certificate and hostname verification
 
 ### [2.0.0](https://github.com/ratepay/php-library/compare/1.8.5...2.0.0) (2026-10-19)
